@@ -1,5 +1,4 @@
-<p align="center">
-  <img src=https://files.catbox.moe/u9d93o.png width="300">
+
 </p>
 
 
