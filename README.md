@@ -7,7 +7,7 @@
 
 <td width="40%" align="center" valign="middle">
 
-<img src="https://files.catbox.moe/1mt4cq.webp" width="350">
+<img src="https://files.catbox.moe/4d4x42.png" width="350">
 
 </td>
 
@@ -17,7 +17,7 @@
 <tr>
 <td>
 
-<img src=https://files.catbox.moe/pxts9w.webp width="28">ㅤㅤ   ㅤ          **aboutㅤㅤ     ㅤㅤ         hash**
+<img src=https://files.catbox.moe/3tun74.webp width="28">ㅤㅤ   ㅤ          **𓈒ㅤㅤ     ㅤ( ◜◡༎ຶ)ㅤ          ֺ　₊**
 
 𓈒ㅤㅤ**h͟a͟s͟h͟ké ㅤ凛修ㅤㅤ       it thing he ㅤ ㅤ    18<sup>yo</sup>**
 
